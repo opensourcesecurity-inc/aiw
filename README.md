@@ -8,7 +8,7 @@
 
 ## What Is This?
 
-The AI Whitepaper is a 50-page technical reference covering every aspect of [SecureNet](https://github.com/opensourcesecurity-inc/securenet) and [SafeNet](https://github.com/opensourcesecurity-inc/safenet). It's designed to be uploaded to ChatGPT, Claude, or any AI assistant so you can ask detailed questions and get accurate answers.
+The AI Whitepaper is a 50-page technical reference covering every aspect of [SecureNet](https://github.com/opensourcesecurity-inc/securenet) and [SafeNet](https://github.com/opensourcesecurity-inc/safenet). It's designed to be uploaded to ChatGPT, Claude, or any AI assistant so you can ask detailed questions and get accurate answers. Please note: Free tier AI plans cannot handle the file size or read it properly. Please use a lowest paid tier plan.
 
 **Don't trust us. Verify us.**
 
@@ -16,8 +16,8 @@ The AI Whitepaper is a 50-page technical reference covering every aspect of [Sec
 
 ## How To Use
 
-1. **Download** the latest PDF from [Releases](https://github.com/opensourcesecurity-inc/aiw/releases/latest)
-2. **Upload** to your preferred AI assistant (ChatGPT, Claude, etc.)
+1. **Download** the latest Markdown files from [Releases](https://github.com/opensourcesecurity-inc/aiw/releases/latest)
+2. **Upload** to your preferred AI assistant (ChatGPT, Claude, etc.) - Note: Free AI accounts can not handle the file size.
 3. **Ask questions** at your own pace, matched to your technical level
 
 ### Example Questions
